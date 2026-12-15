@@ -1,0 +1,1 @@
+class_name CarNode extends RigidBody3D

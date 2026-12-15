@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dvisi0i3o4hug"]
+
+[ext_resource type="Script" uid="uid://brnvnmbneycj" path="res://game/car/car_node.gd" id="1_m4fxi"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_m4fxi"]
+size = Vector3(1, 1, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sdm3n"]
+size = Vector3(1, 1, 3)
+
+[node name="DebugCar" type="RigidBody3D" unique_id=2121055047]
+script = ExtResource("1_m4fxi")
+metadata/_custom_type_script = "uid://brnvnmbneycj"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=329733660]
+mesh = SubResource("BoxMesh_m4fxi")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=256679106]
+shape = SubResource("BoxShape3D_sdm3n")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=161707442]
+transform = Transform3D(1, 0, 0, 0, 0.9659259, 0.25881907, 0, -0.25881907, 0.9659258, 0, 3, 6)
+current = true
